@@ -7,11 +7,19 @@ This stage strengthened my analytical thinking and problem-solving skills and bu
 🔹 Stage 1 – Foundations & Tools
 
 • Introduction to AI & Machine Learning fundamentals
+
 • Analytical thinking and problem-solving skills
+
 • Python programming for ML applications
+
 • Working with data using NumPy and Pandas
+
 • Basics of Deep Learning
+
 • Understanding industry-standard tools and frameworks
+
 • Computer Vision guided project
+
 • Natural Language Processing (NLP) guided project
+
 • Practical, hands-on project implementation experience
